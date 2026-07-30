@@ -1,0 +1,71 @@
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Virtual environments ------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# --- Testing & coverage ---------------------------------------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+.tox/
+.hypothesis/
+
+# --- Type checkers / linters ------------------------------------------------------
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+
+# --- Jupyter -------------------------------------------------------------------
+.ipynb_checkpoints/
+
+# --- Application runtime artifacts -----------------------------------------------
+logs/
+*.log
+output/
+exports/
+
+# --- Streamlit -----------------------------------------------------------------
+.streamlit/secrets.toml
+
+# --- Editors / IDEs --------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS-specific -----------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Environment / secrets --------------------------------------------------------
+.env
+.env.*
+!.env.example

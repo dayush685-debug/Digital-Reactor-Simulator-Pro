@@ -1,0 +1,21 @@
+# Digital-Reactor-Simulator-Pro -- runtime and development dependencies.
+# Install with: pip install -r requirements.txt
+
+# --- Scientific computing core -----------------------------------------------
+numpy>=1.26,<3.0
+scipy>=1.11,<2.0
+pandas>=2.1,<3.0
+
+# --- Visualization ------------------------------------------------------------
+matplotlib>=3.8,<4.0
+plotly>=5.18,<7.0
+
+# --- Dashboard ------------------------------------------------------------------
+streamlit>=1.40,<2.0
+
+# --- Export ----------------------------------------------------------------------
+openpyxl>=3.1,<4.0
+
+# --- Testing ------------------------------------------------------------------
+pytest>=7.4,<10.0
+pytest-cov>=4.1,<6.0
